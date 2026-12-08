@@ -2,8 +2,6 @@
 
 # 📱 Android Keylogger
 
-**Keystrokes in. Telegram out.**
-
 An accessibility-service keylogger for Android that streams captured input to your own Telegram bot.
 
 [![Platform](https://img.shields.io/badge/platform-Android%205.0%2B-3DDC84?logo=android&logoColor=white)](#requirements)
