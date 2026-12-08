@@ -122,7 +122,7 @@ The rebuilt, auto-signed APK lands in APK Editor's output folder. It carries a d
 ## Activate on the target device
 
 1. Enable **Install unknown apps** for your file manager (Settings → Apps → Special access).
-2. Sideload the built APK. If Play Protect blocks it, choose **Install anyway**.
+2. Install the built APK. If Play Protect blocks it, choose **Install anyway**.
 3. Open the app once. Grant any permission prompt.
 4. Go to **Settings → Accessibility → Installed Services** → find the app → toggle the service **ON**.
 5. Confirm the accessibility shortcut shows as enabled.
